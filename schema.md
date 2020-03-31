@@ -14,22 +14,14 @@ Welcome to the Slick wiki!
 |created_at|datetime|not null|
 |updated_at|datetime|not null|
 
-## public channels
+## channels
 
 |column name|data type|details|
 |---|---|---|
 |id|integer|not null, primary key|
 |user_id|integer|not null, foreign key|
 |title|string|not null, indexed, unique|
-|created_at|datetime|not null|
-|updated_at|datetime|not null|
-
-## direct message channels
-
-|column name|data type|details|
-|---|---|---|
-|id|integer|not null, primary key|
-|user_id|integer|not null, foreign key|
+|channel_type|string|not null|
 |created_at|datetime|not null|
 |updated_at|datetime|not null|
 
@@ -39,9 +31,6 @@ Welcome to the Slick wiki!
 |---|---|---|
 |id|integer|not null, primary key|
 |user_id|integer|not null, foreign key|
-|messageable_id|integer|not null, foreign key|
-|messageable_type|string|not null|
-|body|text|not null|
 |attachment_url_id|string||
 |created_at|datetime|not null|
 |updated_at|datetime|not null|
