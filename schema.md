@@ -19,7 +19,7 @@ Welcome to the Slick wiki!
 |column name|data type|details|
 |---|---|---|
 |id|integer|not null, primary key|
-|user_id|integer|not null, foreign key|
+|user_id|integer|not null, foreign key, indexed|
 |title|string|not null, indexed, unique|
 |channel_type|string|not null|
 |created_at|datetime|not null|
@@ -30,7 +30,7 @@ Welcome to the Slick wiki!
 |column name|data type|details|
 |---|---|---|
 |id|integer|not null, primary key|
-|user_id|integer|not null, foreign key|
+|user_id|integer|not null, foreign key, indexed|
 |attachment_url_id|string||
 |created_at|datetime|not null|
 |updated_at|datetime|not null|
@@ -40,8 +40,8 @@ Welcome to the Slick wiki!
 |column name|data type|details|
 |---|---|---|
 |id|integer|not null, primary key|
-|member_id|integer|not null, foreign key|
-|channel_id|integer|not null, foreign key|
+|member_id|integer|not null, foreign key, indexed|
+|channel_id|integer|not null, foreign key, indexed|
 |created_at|datetime|not null|
 |updated_at|datetime|not null|
 
