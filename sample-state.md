@@ -1,6 +1,5 @@
 ```js
-
-const state = {
+{
     entities: {
         
         users: {
@@ -71,5 +70,5 @@ const state = {
     errors: {},
     ui: {},
     sessions: {}
-};
+}};
 ```
