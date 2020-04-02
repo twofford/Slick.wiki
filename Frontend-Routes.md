@@ -15,6 +15,6 @@ The following routes, defined in App, will render components between NavBar and 
     * `Session Form`
 * `/signIn`
     * `Session Form`
-* `/client/:channelId
+* `/client/:channelId`
     * `Messages Container`
         * `Messages`
