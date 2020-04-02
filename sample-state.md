@@ -36,7 +36,7 @@ const state = {
             2: {
                 title: 'Tom Nook & Blathers\' Direct Message',
                 channelType: 'private',
-                channelMembers: [2,143]
+                channelMembers: [2,202]
             }
         },
 
@@ -49,7 +49,7 @@ const state = {
             },
 
             2: {
-                userId: 143,
+                userId: 202,
                 channelId: 1,
                 body: 'Eeek! A bug...!'
             }
