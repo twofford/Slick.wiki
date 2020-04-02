@@ -31,6 +31,7 @@ Welcome to the Slick wiki!
 |---|---|---|
 |id|integer|not null, primary key|
 |user_id|integer|not null, foreign key, indexed|
+|channel_id|integer|not null, foreign key, indexed|
 |body|text|not null|
 |attachment_url_id|string||
 |created_at|datetime|not null|
