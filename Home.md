@@ -1,3 +1,3 @@
 # Slick Design Documents
 * [Schema](https://github.com/twofford/Slick/wiki/schema)
-* Sample State
+* [Sample State](https://github.com/twofford/Slick/wiki/sample-state)
