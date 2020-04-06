@@ -14,3 +14,8 @@
 * `POST api/messages` - create a message
 * `PATCH api/messages` - edit a message
 * `DELETE api/messages/:id` - delete a message
+## channels
+* `GET api/channels/:id` - show a channel
+* `POST api/channels/` - create a channel
+* `PATCH api/channels/:id` - edit a channel
+* `DELETE api/channels/:id` - delete a channel
