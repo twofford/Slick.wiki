@@ -23,7 +23,6 @@ Welcome to the Slick wiki!
 |channel_type|string|not null|
 |created_at|datetime|not null|
 |updated_at|datetime|not null|
-* A `channel`'s `user_id` is the id of its owner
 
 ## messages
 
