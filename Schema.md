@@ -40,7 +40,7 @@ Welcome to the Slick wiki!
 |column name|data type|details|
 |---|---|---|
 |id|integer|not null, primary key|
-|member_id|integer|not null, foreign key, indexed|
+|user_id|integer|not null, foreign key, indexed|
 |channel_id|integer|not null, foreign key, indexed|
 |created_at|datetime|not null|
 |updated_at|datetime|not null|
